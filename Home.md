@@ -4,7 +4,7 @@ The main idea of this application is to be able to access everything you need fo
 in one app.
 
 The user is first greeted with a log in page that looks like this:
-![](images/loginpage.png)
+![](https://github.com/garciama/Fitness_Application/blob/master/images/loginpage.png)
 
 After the user logs in, they will be brought to the home page:
 ![](images/homepage.png)
