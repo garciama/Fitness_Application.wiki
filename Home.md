@@ -4,7 +4,7 @@ The main idea of this application is to be able to access everything you need fo
 in one app.
 
 The user is first greeted with a log in page that looks like this:
-https://i.gyazo.com/c17b22c8309f21e6b21adc6860a538f0.png
+
 
 After the user logs in, they will be brought to the home page:
 https://i.gyazo.com/3071c6b78c238f60abd2d225fba8e3e2.png
