@@ -4,10 +4,10 @@ The main idea of this application is to be able to access everything you need fo
 in one app.
 
 The user is first greeted with a log in page that looks like this:
-
+![](images/loginpage.png)
 
 After the user logs in, they will be brought to the home page:
-![](images/loginpage.png)
+![](images/homepage.png)
 
 From this home page, the user can select any of the available sections:
 - Notes section:
