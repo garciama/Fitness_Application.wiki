@@ -15,7 +15,7 @@ From this home page, the user can select any of the available sections:
 
 -Workout section:
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg)
+![](https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg = 300x900)
 
 - Notes section:
 
