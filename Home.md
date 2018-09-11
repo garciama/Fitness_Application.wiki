@@ -5,26 +5,26 @@ in one app.
 
 The user is first greeted with a log in page that looks like this:
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/loginpage.png)
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/loginpage.png" width="250" height="400">
 
 After the user logs in, they will be brought to the home page:
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/homepage.png)
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/homepage.png" width="250" height="400">
 
 From this home page, the user can select any of the available sections:
 
 -Workout section:
 
-<img src="https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg" width="300" height="900">
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg" width="250" height="400">
 
 - Notes section:
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/notespage.png)
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/notespage.png" width="250" height="400">
 
 - Timer section: 
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/timerpage.png)
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/timerpage.png" width="250" height="400">
 
 - Stopwatch section:
 
-![](https://github.com/garciama/Fitness_Application/blob/master/images/stopwatch.png)
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/stopwatch.png" width="250" height="400">
