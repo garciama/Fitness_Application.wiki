@@ -12,6 +12,11 @@ After the user logs in, they will be brought to the home page:
 ![](https://github.com/garciama/Fitness_Application/blob/master/images/homepage.png)
 
 From this home page, the user can select any of the available sections:
+
+-Workout section:
+
+![](https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg)
+
 - Notes section:
 
 ![](https://github.com/garciama/Fitness_Application/blob/master/images/notespage.png)
