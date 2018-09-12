@@ -17,6 +17,10 @@ From this home page, the user can select any of the available sections:
 
 <img src="https://github.com/garciama/Fitness_Application/blob/master/images/workout.jpg" width="250" height="400">
 
+Nutrition section:
+
+<img src="https://github.com/garciama/Fitness_Application/blob/master/images/nutrition.png" width="250" height="400">
+
 - Notes section:
 
 <img src="https://github.com/garciama/Fitness_Application/blob/master/images/notespage.png" width="250" height="400">
