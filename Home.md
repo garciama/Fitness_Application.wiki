@@ -3,7 +3,7 @@ Welcome to the Fitness_Application wiki!
 The main idea of this application is to be able to access everything you need for your workout and health needs
 in one app.
 
-The user is first greeted with a log in page that looks like this:
+The user is first greeted with a log in page that accepts a username and password:
 
 <img src="https://github.com/garciama/Fitness_Application/blob/master/images/loginpage.png" width="250" height="400">
 
